@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>la grid de bootstrap 5</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+<style>
+    .row>div{
+        background: gray;
+        margin: 10px 0;
+        padding: 40px;
+    }
+</style>
+<body>
+    <div class="container">
+        <!--los tamaños de bootstrap son:
+        .col                 extra pequeño(Extra Small)                 -smarphones vertical               menos de 576px
+        .col-sm              pequeño (small)                            -smarphones verticales             mas de 576px y menos de 768px
+        .col-md              mediano (medium)                           -tabletas                          mas de 768px y menos de 992px
+        .col-lg              largo(large)                               -computadoras                      mas de 992px mens de 1200px
+        .col-xl              extra largo (extra large)                  -computadoras                      mas de 1200px
+        .col-xxl             extra largo(extra extra large)             -televisores                       mas de 1400px
+        -->
+        <div class="row">
+            <div class="col-12 col-sm-6">
+                <h1>Hola Mundo</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam quam porro modi odio eum amet enim
+                    ipsa voluptate beatae ut nesciunt, obcaecati est quaerat, saepe dolore totam illo quod. Culpa!</p>
+                <button class="btn btn-primary">ver mas</button>
+            </div>
+
+            <div class="col-12 col-sm-6">
+                <h1>Hola Mundo</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam quam porro modi odio eum amet enim
+                    ipsa voluptate beatae ut nesciunt, obcaecati est quaerat, saepe dolore totam illo quod. Culpa!</p>
+                <button class="btn btn-primary">ver mas</button>
+            </div>
+
+            <div class="col-12">
+                <h1>Hola Mundo</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam quam porro modi odio eum amet enim
+                    ipsa voluptate beatae ut nesciunt, obcaecati est quaerat, saepe dolore totam illo quod. Culpa!</p>
+                <button class="btn btn-primary">ver mas</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
